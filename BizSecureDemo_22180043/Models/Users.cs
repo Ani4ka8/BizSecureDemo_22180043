@@ -1,5 +1,5 @@
 ﻿namespace BizSecureDemo_22180043.Models;
-public class AppUser
+public class Users
 {
     public int Id { get; set; }
     public string Email { get; set; } = "";

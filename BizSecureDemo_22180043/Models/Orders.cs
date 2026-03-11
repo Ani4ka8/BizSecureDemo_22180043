@@ -1,5 +1,5 @@
 ﻿namespace BizSecureDemo_22180043.Models;
-public class Order
+public class Orders
 {
     public int Id { get; set; }
     public int UserId { get; set; }          // собственик
